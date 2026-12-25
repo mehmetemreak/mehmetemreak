@@ -20,8 +20,8 @@ Small, self-contained browser experiments — interactive explainers, net-art, m
 - **[Liberteryen Temeller Atlası](https://mehmetemreak.github.io/liberteryen-temeller-atlasi/)** ([code](https://github.com/mehmetemreak/liberteryen-temeller-atlasi)) `TR` — Interactive atlas of libertarian political philosophy.
 
 #### Games
-- **[stepdle](https://tiptoe.day/)** ([code](https://github.com/mehmetemreak/stepdle)) `EN` — Wordle-inspired daily memory-path browser puzzle.
-- **[trivia-wc](https://mehmetemreak.github.io/trivia-wc/)** ([code](https://github.com/mehmetemreak/trivia-wc)) `TR · EN` — Football trivia quiz for the 2026 World Cup.
+- `WIP` **[tiptoe / stepdle](https://tiptoe.day/)** ([code](https://github.com/mehmetemreak/stepdle)) `EN` — Wordle-inspired daily memory-path browser puzzle.
+- `WIP` **[trivia-wc](https://mehmetemreak.github.io/trivia-wc/)** ([code](https://github.com/mehmetemreak/trivia-wc)) `TR · EN` — Football trivia quiz for the 2026 World Cup.
 
 ---
 
