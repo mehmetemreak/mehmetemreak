@@ -26,4 +26,4 @@ Small, self-contained browser experiments — interactive explainers, net-art, m
 ---
 
 Reach out on Instagram: [@mehmetemre.ak](https://www.instagram.com/mehmetemre.ak/) · X: [@mehmetemre_ak](https://x.com/mehmetemre_ak)  
-Support: [GitHub Sponsors](https://github.com/sponsors/mehmetemreak) · [Buy Me a Coffee](https://buymeacoffee.com/pvwzohgzw) · [Kreosus](https://kreosus.com/mehmetemreak)
+Support: [GitHub Sponsors](https://github.com/sponsors/mehmetemreak) · [Buy Me a Coffee](https://buymeacoffee.com/mehmetemreak) · [Kreosus](https://kreosus.com/mehmetemreak)
