@@ -5,7 +5,7 @@ Small, self-contained browser experiments — interactive explainers, net-art, m
 ---
 
 #### AI & Net-Art
-- **[unsigned / İmzasız](https://mehmetemreak.github.io/unsigned/)** ([code](https://github.com/mehmetemreak/unsigned)) `EN · TR` — How an AI picks its words, slowed down until you can see it.
+- **[unsigned / *-mIş*](https://mehmetemreak.github.io/unsigned/)** ([code](https://github.com/mehmetemreak/unsigned)) `EN · TR` — How an AI picks its words, slowed down until you can see it.
 - **[the tenth line](https://mehmetemreak.github.io/the-tenth-line/)** ([code](https://github.com/mehmetemreak/the-tenth-line)) `EN` — A tiny perceptron learns to take sides in an imaginary war between Atlantis and Lemuria, then reads you.
 - **[one-night](https://mehmetemreak.github.io/one-night/)** ([code](https://github.com/mehmetemreak/one-night)) `EN` — Everything a swarm of AI agents made in one night: interactive DVD menu, music, films, games, and juried works.
 
