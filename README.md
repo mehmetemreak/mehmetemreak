@@ -25,4 +25,4 @@ Small, self-contained browser experiments — interactive explainers, net-art, m
 
 ---
 
-Reach out on X: [@mehmetemre_ak](https://x.com/mehmetemre_ak)
+Reach out on Instagram: [@mehmetemre.ak](https://www.instagram.com/mehmetemre.ak/) · X: [@mehmetemre_ak](https://x.com/mehmetemre_ak)
