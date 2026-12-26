@@ -16,6 +16,7 @@ Small, self-contained browser experiments — interactive explainers, net-art, m
 
 #### Tools & Explorations
 - **[d20-pomodoro](https://mehmetemreak.github.io/d20-pomodoro/)** ([code](https://github.com/mehmetemreak/d20-pomodoro)) `EN` — Randomized focus for people who hate timers: write one task, roll a die, work that many minutes.
+- **[session-naming](https://github.com/mehmetemreak/session-naming)** `EN` — One `[Domain] Topic` naming rule that keeps your Claude, Claude Code and Antigravity chat lists readable.
 - **[stick-home](https://github.com/mehmetemreak/stick-home/releases/latest)** ([code](https://github.com/mehmetemreak/stick-home)) `TR · EN` — Lightweight (~340 KB), root-free Android TV launcher for the Xiaomi Mi TV Stick.
 - **[Liberteryen Temeller Atlası](https://mehmetemreak.github.io/liberteryen-temeller-atlasi/)** ([code](https://github.com/mehmetemreak/liberteryen-temeller-atlasi)) `TR` — Interactive atlas of libertarian political philosophy.
 
