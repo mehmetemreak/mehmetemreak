@@ -17,6 +17,8 @@ Small, self-contained browser experiments — interactive explainers, net-art, m
 #### Tools & Explorations
 - **[d20-pomodoro](https://mehmetemreak.github.io/d20-pomodoro/)** ([code](https://github.com/mehmetemreak/d20-pomodoro)) `EN` — Randomized focus for people who hate timers: write one task, roll a die, work that many minutes.
 - **[session-naming](https://github.com/mehmetemreak/session-naming)** `EN` — One `[Domain] Topic` naming rule that keeps your Claude, Claude Code and Antigravity chat lists readable.
+- **[mtg-table](https://mehmetemreak.github.io/mtg-table/)** ([code](https://github.com/mehmetemreak/mtg-table)) `EN` — Two-sided offline table helper for your first games of Magic: The Gathering: life totals, turn steps, creature counters, and glossary.
+- **[my-magic-cards](https://mehmetemreak.github.io/my-magic-cards/)** ([code](https://github.com/mehmetemreak/my-magic-cards)) `EN` — Personal Magic: The Gathering card binder PWA with drag-and-drop photo support.
 - **[stick-home](https://github.com/mehmetemreak/stick-home/releases/latest)** ([code](https://github.com/mehmetemreak/stick-home)) `TR · EN` — Lightweight (~340 KB), root-free Android TV launcher for the Xiaomi Mi TV Stick.
 - **[Liberteryen Temeller Atlası](https://mehmetemreak.github.io/liberteryen-temeller-atlasi/)** ([code](https://github.com/mehmetemreak/liberteryen-temeller-atlasi)) `TR` — Interactive atlas of libertarian political philosophy.
 
